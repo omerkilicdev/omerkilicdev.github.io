@@ -252,7 +252,6 @@ h2 {
 }
 .contact-icons a:hover { color: var(--theme); transform: translateY(-2px); text-decoration: none; }
 .contact-icons svg { width: 1.6rem; height: 1.6rem; }
-.contact-icons .cv-icon { font-family: var(--slab); font-size: 1.35rem; line-height: 1; font-weight: 400; }
 
 /* --------------------------------------------------------------- news ---- */
 

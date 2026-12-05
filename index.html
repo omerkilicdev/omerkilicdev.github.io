@@ -37,7 +37,6 @@
         <li><a href="#work">work</a></li>
         <li><a href="research/">research</a></li>
         <li><a href="workshop/">workshop</a></li>
-        <li><a href="Omer_Kilic_CV.pdf" target="_blank" rel="noopener">cv</a></li>
         <li>
           <button id="light-toggle" type="button" title="Change theme" aria-label="Change theme">
             <!-- system -->
@@ -93,10 +92,8 @@
 
       <p>
         I spent Aug&ndash;Sep 2026 at <a href="https://www.tusas.com/en">Turkish Aerospace (TUSA&#350;)</a>
-        on <strong>KAAN</strong> store-separation aerodynamics, six-degree-of-freedom trajectory
-        analysis and rotor-blade manufacturing, and the summer of 2025 in
-        <a href="https://people.njit.edu/profile/gor">Prof. Gennady Gor</a>&rsquo;s <a href="https://web.njit.edu/~gor/">Laboratory for Materials Interfaces</a> at <a href="https://www.njit.edu/">NJIT</a>, on Monte Carlo simulation of helium in
-        nanoscale cavities in zirconium.
+        and the summer of 2025 in
+        <a href="https://people.njit.edu/profile/gor">Prof. Gennady Gor</a>&rsquo;s <a href="https://web.njit.edu/~gor/">Laboratory for Materials Interfaces</a> at <a href="https://www.njit.edu/">NJIT</a>.
       </p>
 
       <p>
@@ -124,7 +121,6 @@
 
     <div class="social">
       <div class="contact-icons">
-        <a href="Omer_Kilic_CV.pdf" title="Curriculum vitae" target="_blank" rel="noopener"><span class="cv-icon">cv</span></a>
         <a href="mailto:omer.kilic@rutgers.edu" title="Email">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5zM4.3 6 12 11.7 19.7 6zM20 7.6l-7.4 5.5a1 1 0 0 1-1.2 0L4 7.6V18h16z"/></svg>
         </a>
@@ -176,11 +172,6 @@
             <td><strong>Started as a candidate engineer at Turkish Aerospace (TUSA&#350;)</strong>
               in the SKY Global T&uuml;rk internship programme (through YTB&rsquo;s T&uuml;rkiye
               Internship Programme), in UAV Manufacturing and KAAN Aerodynamics.
-              <ul>
-                <li>KAAN store separation: meshing, solver runs, 6-DOF trajectory analysis</li>
-                <li>First-principles flight-dynamics study of the KAAN fighter</li>
-                <li>T129 ATAK main-rotor blade manufacturing and balancing report</li>
-              </ul>
             </td>
           </tr>
           <tr>
@@ -228,17 +219,6 @@
           <div class="title">Multipole moments and the lumped wake of flapping-wing vortex rings</div>
           <div class="where">Denda Lab, Rutgers MAE, with Prof. Mitsunori Denda; co-advised by Prof. Onur Bilgen</div>
           <div class="when">2026 &ndash; present</div>
-          <p class="blurb">
-            Closed-form multipole moments of polygonal vortex rings (dipole, quadrupole,
-            octupole), with shift and combination rules and an a-priori far-field error bound;
-            on them, a lumped-wake rule for the group&rsquo;s 3-D discrete-vortex solver: one
-            equivalent vortex ring per group of far-wake rings, carrying its impulse, placed by
-            its quadrupole and shaped by its second moment of area. The library is verified
-            against direct summation across 40 test groups and 274 checks. Along the way the
-            solver&rsquo;s velocity kernel became exact and fully vectorized, taking a 15-step
-            run from <strong>1,783 s to 50 s</strong>; the multipole far field overtakes that
-            kernel at wakes roughly ten times larger.
-          </p>
           <div class="links">
             <a href="research/">research page</a>
             <a href="https://flapping-wings.vercel.app/research/lumped-wake/" target="_blank" rel="noopener">3-D wake viewer</a>
@@ -257,13 +237,6 @@
           <div class="title">Student-built solid rocket motors, 38 to 98&nbsp;mm</div>
           <div class="where">Rutgers Rocket Propulsion Lab (RRPL), propulsion team</div>
           <div class="when">Jan 2025 &ndash; present</div>
-          <p class="blurb">
-            A leading part in the team&rsquo;s 98&nbsp;mm motor: an aluminium casing proven to
-            1,200&nbsp;psi, a phenolic and graphite nozzle that survived, and two static fires in
-            December 2025 at about <strong>5,100&ndash;5,400&nbsp;N&middot;s</strong>, four times
-            the team&rsquo;s first 54&nbsp;mm motor. The project page tells the whole story from
-            2021 in photos, test videos and data, including the 2024 Spaceport America Cup.
-          </p>
           <div class="links">
             <a href="rrpl/">project page</a>
           </div>
@@ -280,13 +253,6 @@
           <div class="title">KAAN store separation and flight dynamics</div>
           <div class="where">Turkish Aerospace (TUSA&#350;), KAAN Aerodynamics</div>
           <div class="when">Aug &ndash; Sep 2026</div>
-          <p class="blurb">
-            Ran store-separation studies end to end: geometry preparation, meshing, solver
-            execution, six-degree-of-freedom trajectory analysis and post-processing, alongside
-            scaled-store wind-tunnel tests. Separately derived the 6-DOF Newton&ndash;Euler equations
-            of motion, stability derivatives and spin behaviour from first principles, and
-            documented how the aerodynamic database and surrogate models are built.
-          </p>
           <div class="links">
             <a href="tusas/">project page</a>
           </div>
@@ -302,13 +268,6 @@
           <div class="title">T129 main-rotor blade manufacturing and balancing</div>
           <div class="where">Turkish Aerospace (TUSA&#350;), UAV Manufacturing</div>
           <div class="when">Aug &ndash; Sep 2026</div>
-          <p class="blurb">
-            Technical report evaluating production approaches for AKSUNGUR propeller blades:
-            master tooling, tolerances, centre-of-gravity control, and gram-scale tip trim-mass
-            corrections with their moment-arm effect on rotor vibration. Also mapped the
-            design-to-production data chain across the AKSUNGUR, ANKA-3, Super &#350;im&#351;ek and
-            AYAZ programmes.
-          </p>
           <div class="links">
             <a href="tusas/">project page</a>
           </div>
@@ -325,14 +284,6 @@
           <div class="title">Helium in nanoscale cavities: grand canonical Monte Carlo</div>
           <div class="where">Laboratory for Materials Interfaces (Prof. Gennady Gor), NJIT</div>
           <div class="when">Summer 2025</div>
-          <p class="blurb">
-            Reproduced a published result first: the elastic modulus of argon in spherical
-            nanopores from particle-number fluctuations, matching the published curve within
-            two standard errors over 2.25&ndash;5.5&nbsp;nm. Then built a helium&ndash;zirconium
-            model and ran 28 chemical-potential points at 573&nbsp;K and 973&nbsp;K in a
-            3.0&nbsp;nm cavity, with a Python driver that runs the sweep in parallel and
-            block-averaged statistics throughout.
-          </p>
           <div class="links">
             <a href="njit/">project page</a>
             <a href="https://github.com/omerkilicdev/computational_chemistry/blob/main/Spherical%20Helium%20Confinement%20in%20Zirconium%20at%20Nuclear%20Reaction%20Temperatures.pdf" target="_blank" rel="noopener">report</a>
@@ -350,13 +301,6 @@
           <div class="title">Instrumenting an electric pickup truck</div>
           <div class="where">Bergen Community College STEM Research Center, nine-student team</div>
           <div class="when">2024 &ndash; 2025</div>
-          <p class="blurb">
-            A 1998 Chevrolet K1500 converted to electric drive, with a 117&nbsp;V, 41&nbsp;kWh
-            LiFePO<sub>4</sub> pack. With a teammate I wrote the CAN bus decoder for the
-            battery-management system&rsquo;s frames, then the first in-cab logger around it:
-            GPS, SD-card logging and a live display of pack current, voltage, weakest cell and
-            the discharge limit that decides when the truck shuts down.
-          </p>
           <div class="links">
             <a href="ev/">project page</a>
             <a href="https://github.com/omerkilicdev/EV-programs-BCC" target="_blank" rel="noopener">code</a>
@@ -374,15 +318,6 @@
           <div class="title">Hi Tech Electrical Contractors</div>
           <div class="where">Founder and owner, northern New Jersey</div>
           <div class="when">Ongoing, alongside my studies</div>
-          <p class="blurb">
-            A residential and light-commercial electrical contracting company that I started and
-            run: I win the jobs, price them, plan the circuits, pull the permits, diagnose the
-            faults and do the installations myself, from fixtures and EV chargers to new wiring
-            and service-panel upgrades, including an electrical contracting project at a US Army
-            support site. It holds a 5.0 rating across 22 verified customer reviews
-            on The Home Depot&rsquo;s Pro Referral. Running it taught me to own a problem from the
-            first call to the final inspection.
-          </p>
           <div class="links">
             <a href="https://proreferral.homedepot.com/public-profile/861937" target="_blank" rel="noopener">reviews and projects</a>
             <a href="media/business/on-the-job.webp" target="_blank" rel="noopener">on the job</a>
